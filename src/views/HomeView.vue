@@ -15,6 +15,7 @@ onMounted(() => {
 })
 
 function handleSelectCategory(category) {
+  quizStore.resetGame()
   router.push({ name: 'play', params: { categorySlug: category.slug } })
 }
 </script>
@@ -52,6 +53,18 @@ function handleSelectCategory(category) {
           <Trophy class="h-4 w-4 text-amber-500" />
           Skorboard'u Gör
         </BaseButton>
+      </div>
+
+      <div class="mx-auto mt-7 grid max-w-xl grid-cols-3 gap-2 text-xs font-semibold text-slate-600 sm:gap-3">
+        <div class="rounded-2xl border border-slate-200/80 bg-white/80 px-3 py-2.5 shadow-sm">
+          <span class="font-display text-indigo-600">1.</span> Kategori Seç
+        </div>
+        <div class="rounded-2xl border border-slate-200/80 bg-white/80 px-3 py-2.5 shadow-sm">
+          <span class="font-display text-indigo-600">2.</span> 20 Soru × 5 sn
+        </div>
+        <div class="rounded-2xl border border-slate-200/80 bg-white/80 px-3 py-2.5 shadow-sm">
+          <span class="font-display text-indigo-600">3.</span> Hız Bonusu Kazan
+        </div>
       </div>
     </div>
 
